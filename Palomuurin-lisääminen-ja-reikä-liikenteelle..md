@@ -1,0 +1,2 @@
+## Palomuurin asennus.
+
